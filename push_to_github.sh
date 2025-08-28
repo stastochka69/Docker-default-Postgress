@@ -4,7 +4,7 @@
 # Настройка переменных
 # ==============================
 PROJECT_DIR="/Users/stas/Desktop/Pastpanel_docker/postgresql-server"
-GITHUB_REPO="https://github.com/stastochka69/Docker-default-Postgress.git"
+GITHUB_REPO="git@github.com:stastochka69/Docker-default-Postgress.git"
 BRANCH_NAME="main"
 COMMIT_MESSAGE="Initial commit: добавлен docker-compose и проект"
 
